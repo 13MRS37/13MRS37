@@ -40,13 +40,14 @@ My focus is on applied cryptography and defensive security, with particular inte
 
 ## Hands-on Security Practice
 
-- **Hack The Box Machines:** 14 machines successfully compromised (Pwned/rooted) - ongoing.
-- **Hack The Box Sherlocks:** 2 hands-on investigations completed - ongoing.
+- **Hack The Box Machines:** 15 machines successfully compromised (Pwned/rooted) - ongoing. [Writeups & Tools](https://github.com/13MRS37/Hack-The-Box-Machines-Tools-and-Writeups)
+- **Hack The Box Sherlocks:** 1 investigation completed - ongoing.
 
 ## Current Focus
 
 - **SOC & SIEM:** Log analysis, security monitoring, detection engineering, and investigation workflows.
 - **DFIR & Threat Hunting:** Digital forensics, Windows artifacts, incident investigation, and threat detection.
+- **Penetration Testing Labs:** Hands-on practice in service enumeration, vulnerability exploitation, Linux privilege escalation, and post-exploitation through Hack The Box.
 - **Applied Cryptography:** CP-ABE implementations, access-policy processing, and pairing-based cryptographic systems.
 
 ## Technical Skills
@@ -75,7 +76,9 @@ My focus is on applied cryptography and defensive security, with particular inte
 
 ### Security Tools & Platforms
 
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=linux&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
