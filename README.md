@@ -40,7 +40,7 @@ My focus is on applied cryptography and defensive security, with particular inte
 
 ## Hands-on Security Practice
 
-- **Hack The Box Machines:** 17 machines successfully compromised (Pwned/rooted) - ongoing. [Writeups & Tools](https://github.com/13MRS37/Hack-The-Box-Machines-Tools-and-Writeups)
+- **Hack The Box Machines:** 18 machines successfully compromised (Pwned/rooted) - ongoing. [Writeups & Tools](https://github.com/13MRS37/Hack-The-Box-Machines-Tools-and-Writeups)
 - **Hack The Box Challenges:** 12 challenges completed — ongoing.
 - **Hack The Box Sherlocks:** 1 investigation completed - ongoing.
 
