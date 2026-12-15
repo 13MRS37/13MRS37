@@ -1,4 +1,4 @@
-Cybersecurity Engineering | Security Operations | Penetration Testing | Cryptography
+# Cybersecurity Engineering | Security Operations | Penetration Testing | Cryptography
 
 <a href="https://www.linkedin.com/in/pmiarisgrivas">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
